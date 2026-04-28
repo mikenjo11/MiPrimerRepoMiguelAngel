@@ -1,0 +1,3 @@
+Tarea 1: estudiar Git
+Tarea 2: practicar commits
+Tarea 3: subir archivos a GitHub
